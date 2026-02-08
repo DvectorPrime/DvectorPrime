@@ -3,7 +3,7 @@
 
 > I'm a **Frontend Developer** and a **Computer Science student** at the University of Ibadan, passionate about building user-centric web applications. 
 >
-> I specialize in the React ecosystem and am actively expanding my skills into Data Science and AI, **with a clear goal of becoming a Machine Learning Engineer.**
+> I specialize in the React ecosystem and am actively expanding my skills into Data Science and AI, **with a clear goal of becoming a Machine Learning Operations Engineer.**
 
 ---
 
