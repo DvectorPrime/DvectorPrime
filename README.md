@@ -1,41 +1,46 @@
 # Hi there, I'm Victor 👋
 ### (VICTOR EFEMENA NWACHUKWU)
 
-> I'm a **Frontend Developer** and a **Computer Science student** at the University of Ibadan, passionate about building user-centric web applications.
+> I'm a **Computer Science student at the University of Ibadan** and a **frontend and full-stack developer** who enjoys building user-focused web applications and applied AI products.
 >
-> I specialize in the React ecosystem and am actively expanding my skills into Data Science and AI, **with a clear goal of becoming a Machine Learning Operations Engineer.**
+> I'm currently exploring **AI Engineering** and **Deep Learning**, participating in hackathons, and practicing **MLOps** as I work toward my goal of becoming an **MLOps Engineer**.
 
 ---
 
-### 🌱 I'm Currently Learning
+### 🌱 Current Focus
 
-* Diving deep into **MongoDB** to broaden my database expertise.
-* Exploring **Machine Learning** concepts and tools like **NumPy**, **Pandas**, and **Matplotlib** to build a strong foundation for my MLOps journey.
+* Exploring **AI Engineering** and **Deep Learning** through hands-on projects.
+* Practicing **MLOps** as I work toward becoming an **MLOps Engineer**.
+* Participating in hackathons to collaborate, experiment, and build.
 
 ---
 
 ### 🚀 My Featured Projects
 
+### 📊 LendIQ
+> An end-to-end loan-risk assessment application using machine learning to support more informed credit decisions with explainable predictions.
+* **Tech:** Next.js, Node.js, Express.js, FastAPI, Python, XGBoost, SHAP, MongoDB
+* [**Live Demo**](https://lendiq-eosin.vercel.app/) | [**GitHub Repo**](https://github.com/DvectorPrime/lendiq)
+
 ### 💰 FinPrime
-> An AI-powered personal finance web application that provides intelligent budget tracking and financial insights. Features a full-stack architecture with a dedicated backend API and a hosted PostgreSQL database.
+> A full-stack personal finance tracker for managing transactions and budgets, with financial insights.
 * **Tech:** Next.js, Express.js, PostgreSQL, Supabase
 * **Hosted on:** Vercel (Frontend) · Render (Backend) · Supabase (Database)
 * [**Live Demo**](https://finprime.vercel.app/) | [**Frontend Repo**](https://github.com/DvectorPrime/FinPrime) | [**Backend Repo**](https://github.com/DvectorPrime/finprime-backend-app)
 
-### 📝 VP Notes
-> A cloud-synced note-taking app allowing users to securely create, retrieve, and manage their notes from any device using Firebase authentication.
-* **Tech:** React.js, Firebase, CSS
-* [**Live Demo**](http://notes-app-vn01.firebaseapp.com/) | [**GitHub Repo**](https://github.com/DvectorPrime/notes-application)
+### 🤰 MamaCare AI
+> An AI-powered maternal-health platform for pregnancy risk prediction, medical-report interpretation, and multilingual voice and text assistance.
+* **Tech:** Next.js, FastAPI, MongoDB, Gemini API, speech services
+* [**Live Demo**](https://mamacare-piky.onrender.com/) | [**GitHub Repo**](https://github.com/Orithon/MamaCare_AI)
 
-### ✅ To-Do Application
-> A sleek and responsive task management app for organizing daily to-dos. Built with a modern stack including TypeScript and TailwindCSS for a clean UI.
-* **Tech:** React.js, TypeScript, TailwindCSS, Firebase
-* [**Live Demo**](https://vptodo1.web.app/) | [**GitHub Repo**](https://github.com/DvectorPrime/todo-app)
+### 📚 COS101 Quiz Prep
+> A quiz application to help University of Ibadan students prepare for COS101.
+* [**GitHub Repo**](https://github.com/DvectorPrime/pssf-ui-100lvl-quizzes)
 
-### 🏛️ Government Quiz App
-> An interactive quiz app that tests users' knowledge on government-related topics. This project demonstrates core React concepts like state management and component handling.
-* **Tech:** React.js, Firebase, CSS
-* [**Live Demo**](https://my-quiz-app-vnp01.web.app/) | [**GitHub Repo**](https://github.com/DvectorPrime/my-quiz-app)
+### 🚗 Vehicle Service Booking (UI-VSB)
+> A vehicle service platform for booking workshop appointments, simulating payments, tracking repairs, and managing workshop operations.
+* **Tech:** PHP, JavaScript
+* [**GitHub Repo**](https://github.com/DvectorPrime/ui-vsb)
 
 ---
 
@@ -84,4 +89,5 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 </p>
