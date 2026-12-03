@@ -33,7 +33,7 @@
 * **Tech:** Next.js, FastAPI, MongoDB, Gemini API, speech services
 * [**Live Demo**](https://mamacare-piky.onrender.com/) | [**GitHub Repo**](https://github.com/Orithon/MamaCare_AI)
 
-### 📚 COS101 Quiz Prep
+### 📚 pssf-ui-100lvl-quizzes
 > A quiz application to help University of Ibadan students prepare for COS101.
 * [**GitHub Repo**](https://github.com/DvectorPrime/pssf-ui-100lvl-quizzes)
 
